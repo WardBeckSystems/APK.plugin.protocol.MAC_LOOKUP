@@ -2,7 +2,7 @@
 
 ← [Wiki home](../README.md)
 
-A library, so it ships inside the binaries that link it — thirteen plugin crates (APPLETV, CHROMECAST, DANTE, DNSSD, MILAN, NETBOX, NETGEAR, NMOS, NMOS_CONTROL, PING, PLAYSTATION, PRINTERS, PTP), all in `apk-plugins:local`, built by `DISCOVERY.Engine/Docker/Dockerfile` (which copies `LIBRARY/` whole, so the seed is there for `include_str!`). `NODE.BareMetal` and `DATABUS.Broker.MQTT` Dockerfiles also copy `SRC/` as a workspace member.
+A library, so it ships inside the binaries that link it — twelve plugin crates (APPLETV, CHROMECAST, DANTE, DNSSD, MILAN, NETGEAR, NMOS, NMOS_CONTROL, PING, PLAYSTATION, PRINTERS, PTP), all in `apk-plugins:local`, built by `DISCOVERY.Engine/Docker/Dockerfile` (which copies `LIBRARY/` whole, so the seed is there for `include_str!`). `NODE.BareMetal` and `DATABUS.Broker.MQTT` Dockerfiles also copy `SRC/` as a workspace member.
 
 At run time the plugin image sets `APKAUDIO_MAC_CACHE=/var/lib/apkaudio/mac/oui_cache.txt` (`DISCOVERY.Engine/Docker/Dockerfile` line 168) and `Docker/plugin-base.yml` mounts the named volume `apk-audio-mac-lookup-cache` there, so every plugin shares one cache.
 
